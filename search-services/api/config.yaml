@@ -1,0 +1,7 @@
+log_level: DEBUG
+words_address: localhost:28081
+update_address: localhost:28082
+search_address: localhost:8080
+api_server:
+  address: localhost:8000
+  timeout: 5s
